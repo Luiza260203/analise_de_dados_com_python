@@ -39,17 +39,9 @@ Os projetos são desenvolvidos no **[Google Colaboratory](https://colab.research
 
 Conforme novas análises forem concluídas, os projetos serão organizados e listados abaixo:
 
-| Projeto / Dataset | Descrição | Link |
+| Projeto / Dataset | Descrição | Nome do documento nos arquivos no repositório |
 | :--- | :--- | :--- |
-| *Em breve* | *Primeira análise exploratória* | [Abrir no Colab](#) |
-
----
-
-## 🚀 Como Contribuir ou Testar
-
-1. Navegue até o arquivo `.ipynb` desejado neste repositório.
-2. Clique no botão **"Open in Colab"** (quando disponível) ou faça o download do notebook.
-3. Execute as células sequencialmente para reproduzir a análise.
+| *Análise de eclipses solares* | *Primeira análise exploratória* | solar_eclipses.ipynb(#) |
 
 ---
 *Feito com ☕ e Python.*
